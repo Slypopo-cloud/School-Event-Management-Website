@@ -2,7 +2,9 @@
 const students = [
     { name: 'Alice Johnson' },
     { name: 'Bob Smith' },
-    { name: 'Charlie Brown' }
+    { name: 'Charlie Brown' },
+    { name: 'Daisy Miller' },
+    { name: 'Ethan Hunt' }
 ];
 const events = [
     { name: 'Science Fair' },
