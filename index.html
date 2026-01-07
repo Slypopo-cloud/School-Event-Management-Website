@@ -1,38 +1,67 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>School Event Management</title>
-    <link rel="stylesheet" href="style.css" />
-  </head>
-  <body>
-    <h1>School Event Management</h1>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app-container">
+        <header class="app-header">
+            <h1>School Event Management</h1>
+            <p class="subtitle">Streamlining campus activities</p>
+        </header>
 
-    <h2>Students</h2>
-    <ul id="student-list">
-      <!-- Students will be populated here -->
-    </ul>
+        <main class="dashboard-grid">
+            <!-- Left Column: Lists -->
+            <section class="card students-card">
+                <h2><span class="icon">🎓</span> Students</h2>
+                <ul id="student-list" class="styled-list">
+                    <!-- Students will be populated here -->
+                </ul>
+            </section>
 
-    <h2>Events</h2>
-    <ul id="event-list">
-      <!-- Events will be populated here -->
-    </ul>
+            <section class="card events-card">
+                <h2><span class="icon">📅</span> Events</h2>
+                <ul id="event-list" class="styled-list">
+                    <!-- Events will be populated here -->
+                </ul>
+            </section>
 
-    <h2>Register</h2>
-    <form id="registration-form">
-        <input type="text" id="student-name" placeholder="Student Name" required>
-        <select id="event-select">
-            <!-- Options populated dynamically -->
-        </select>
-        <button type="submit">Register</button>
-    </form>
+            <!-- Right/Bottom Column: Registration -->
+            <section class="card registration-card">
+                <h2><span class="icon">📝</span> Register</h2>
+                <form id="registration-form" class="styled-form">
+                    <div class="form-group">
+                        <label for="student-name">Student Name</label>
+                        <input type="text" id="student-name" placeholder="Enter full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="event-select">Select Event</label>
+                        <select id="event-select">
+                            <!-- Options populated dynamically -->
+                        </select>
+                    </div>
+                    <button type="submit" class="btn-primary">Confirm Registration</button>
+                </form>
+            </section>
 
-    <h2>Registrations</h2>
-    <ul id="registration-list">
-        <!-- Registrations will appear here -->
-    </ul>
+            <section class="card log-card">
+                <h2><span class="icon">📋</span> Recent Registrations</h2>
+                <ul id="registration-list" class="styled-list log-list">
+                    <!-- Registrations will appear here -->
+                </ul>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p>&copy; 2026 Valley High School. All rights reserved.</p>
+        </footer>
+    </div>
 
     <script src="script.js"></script>
-  </body>
+</body>
 </html>
